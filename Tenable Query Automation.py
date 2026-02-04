@@ -81,7 +81,7 @@ for vulnkey in vuln_dict.keys():
 
 # Desired Data layout
 # data = [
-#     ['DOMAIN_NAME\\OIT-ES-D-020', 'IP_ADDRESS', 'Oracle VM VirtualBox (April 2024 CPU)', 'Medium', 'Apply the appropriate patch according to the April 2024 Oracle Critical Patch Update advisory.', 'https://www.oracle.com/docs/tech/security-alerts/cpuapr2024csaf.json\nhttps://www.oracle.com/security-alerts/cpuapr2024.html']
+#     ['DOMAIN_NAME\\MACHINE-NAME', 'IP_ADDRESS', 'Oracle VM VirtualBox (April 2024 CPU)', 'Medium', 'Apply the appropriate patch according to the April 2024 Oracle Critical Patch Update advisory.', 'https://www.oracle.com/docs/tech/security-alerts/cpuapr2024csaf.json\nhttps://www.oracle.com/security-alerts/cpuapr2024.html']
 # ]
 
 # Get Current date and format as "DD/MM/YYYY" to name CSV File
@@ -98,3 +98,4 @@ with open(f'{current_date}_vulns.csv', 'w', newline='', encoding='utf-8') as vul
     writer.writerows(data)
 
 print("CSV file created successfully!")
+
